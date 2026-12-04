@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-04T07:15:07+08:00",
+  "updated_at": "2026-12-04T20:28:32+08:00",
   "source": "crawl_hotel_official",
   "source_priority": "official_website",
   "registry_count": 37,
-  "pages_parsed": 17,
+  "pages_parsed": 18,
   "hotels": [
     {
       "id": "hotel-mandarin-oriental",
@@ -319,7 +319,7 @@
           "description": "經唯港薈官網預訂指定日子 The Market 自助晚餐，尊享買一送一。",
           "start_date": "2026-12-04",
           "end_date": "2027-01-18",
-          "booking_url": "https://www.hotel-icon.com/",
+          "booking_url": "https://www.hotel-icon.com/offers",
           "tags": [
             "官網獨家",
             "自助餐",
@@ -328,6 +328,57 @@
           "platform": "官網",
           "valid_from": "2026-12-04",
           "valid_to": "2027-01-18"
+        },
+        {
+          "id": "offer-icon-staycation-829e9fae",
+          "category": "staycation",
+          "source_type": "official",
+          "title": "官網優惠：BEST HOTEL OFFERS IN HONG KONG - HOTEL ICON",
+          "description": "詳情以 唯港薈 (Hotel ICON) 官方網站為準，請經官網查閱條款及預訂。",
+          "start_date": "2026-12-04",
+          "end_date": "2027-01-18",
+          "booking_url": "https://www.hotel-icon.com/offers",
+          "tags": [
+            "官網獨家",
+            "官方優惠"
+          ],
+          "platform": "官網",
+          "valid_from": "2026-12-04",
+          "valid_to": "2027-01-18"
+        },
+        {
+          "id": "offer-icon-staycation-da9bfdc7",
+          "category": "staycation",
+          "source_type": "official",
+          "title": "官網優惠：Bed & Breakfast",
+          "description": "詳情以 唯港薈 (Hotel ICON) 官方網站為準，請經官網查閱條款及預訂。",
+          "start_date": "2026-12-05",
+          "end_date": "2027-01-19",
+          "booking_url": "https://www.hotel-icon.com/offers",
+          "tags": [
+            "官網獨家",
+            "官方優惠"
+          ],
+          "platform": "官網",
+          "valid_from": "2026-12-05",
+          "valid_to": "2027-01-19"
+        },
+        {
+          "id": "offer-icon-staycation-f5ca60a9",
+          "category": "staycation",
+          "source_type": "official",
+          "title": "官網優惠：Best Hotel Offers in Hong Kong | Hotel ICON",
+          "description": "詳情以 唯港薈 (Hotel ICON) 官方網站為準，請經官網查閱條款及預訂。",
+          "start_date": "2026-12-06",
+          "end_date": "2027-01-20",
+          "booking_url": "https://www.hotel-icon.com/offers",
+          "tags": [
+            "官網獨家",
+            "官方優惠"
+          ],
+          "platform": "官網",
+          "valid_from": "2026-12-06",
+          "valid_to": "2027-01-20"
         }
       ]
     },
@@ -459,10 +510,10 @@
           "valid_to": "2027-01-18"
         },
         {
-          "id": "offer-cordis-hk-staycation-7f6b7b91",
+          "id": "offer-cordis-hk-staycation-31cebdd1",
           "category": "staycation",
           "source_type": "official",
-          "title": "官網優惠：AROUND CORDIS, HONG KONG",
+          "title": "官網優惠：Important Notice",
           "description": "詳情以 香港康得思酒店 (Cordis, Hong Kong) 官方網站為準，請經官網查閱條款及預訂。",
           "start_date": "2026-12-05",
           "end_date": "2027-01-19",
@@ -476,10 +527,10 @@
           "valid_to": "2027-01-19"
         },
         {
-          "id": "offer-cordis-hk-staycation-66a75c56",
+          "id": "offer-cordis-hk-staycation-7f6b7b91",
           "category": "staycation",
           "source_type": "official",
-          "title": "官網優惠：CORDIS LONG STAY OFFER",
+          "title": "官網優惠：AROUND CORDIS, HONG KONG",
           "description": "詳情以 香港康得思酒店 (Cordis, Hong Kong) 官方網站為準，請經官網查閱條款及預訂。",
           "start_date": "2026-12-06",
           "end_date": "2027-01-20",
@@ -1574,7 +1625,7 @@
           "title": "官網優惠：旺角帝盛酒店尊享",
           "description": "詳情以 旺角帝盛酒店 (Dorsett Mongkok, Hong Kong) 官方網站為準，請經官網查閱條款及預訂。",
           "start_date": "2026-12-04",
-          "end_date": "2027-12-31",
+          "end_date": "2027-01-18",
           "booking_url": "https://www.dorsetthotels.com/zh-hant/dorsett-mongkok/",
           "tags": [
             "官網獨家",
@@ -1582,7 +1633,7 @@
           ],
           "platform": "官網",
           "valid_from": "2026-12-04",
-          "valid_to": "2027-12-31"
+          "valid_to": "2027-01-18"
         }
       ]
     },
@@ -1812,9 +1863,9 @@
   "last_audit_date": "2026-12-04",
   "crawl_stats": {
     "registry_count": 37,
-    "pages_parsed": 17,
+    "pages_parsed": 18,
     "removed_expired": 8,
-    "offers_kept": 77,
+    "offers_kept": 80,
     "audited_on": "2026-12-04"
   }
 }
