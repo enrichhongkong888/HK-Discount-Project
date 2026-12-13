@@ -154,22 +154,6 @@
           },
           "dining_offers": [
             {
-              "restaurant_name": "星巴克咖啡",
-              "shop_no": "2樓 226-227",
-              "title": "【香港美心集團】$50現金券 (1套10張) (即買即用)",
-              "offer_type": "餐飲券",
-              "discount_tag": "$50",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS0UpK000",
-              "image": "https://static7.orstatic.com/userphoto2/photo/1C/122U/07ISC238CF27E2943191A1mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 13691
-            },
-            {
               "restaurant_name": "錦麗",
               "shop_no": "3樓 322-323",
               "title": "$50現金劵 (即買即用)",
@@ -520,6 +504,22 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-12",
               "poi_id": 846671
+            },
+            {
+              "restaurant_name": "星巴克咖啡",
+              "shop_no": "2樓 226-227",
+              "title": "【香港美心集團】$50現金券 (1套10張) (即買即用)",
+              "offer_type": "餐飲券",
+              "discount_tag": "$50",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0UpK000",
+              "image": "https://static7.orstatic.com/userphoto2/photo/1C/122U/07ISC238CF27E2943191A1mx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 13691
             }
           ]
         },
@@ -982,6 +982,22 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-12",
               "poi_id": 567111
+            },
+            {
+              "restaurant_name": "CaN LaH",
+              "shop_no": "3樓 3075",
+              "title": "【香港美心集團】$50現金券 (1套10張) (即買即用)",
+              "offer_type": "餐飲券",
+              "discount_tag": "$50",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0IiWA00",
+              "image": "https://static6.orstatic.com/userphoto2/photo/1K/190L/08W49DB713721C740E960Emx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 706634
             }
           ]
         },
@@ -1479,70 +1495,6 @@
           },
           "dining_offers": [
             {
-              "restaurant_name": "nana's green tea",
-              "shop_no": "B1樓 B128",
-              "title": "咪嘥嘢食店",
-              "offer_type": "訂座折扣",
-              "discount_tag": "咪嘥嘢食店",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS00dOC00",
-              "image": "https://static7.orstatic.com/userphoto3/photo/2Y/2CFY/0GOHH27D4CD3ED8A432316mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 816642
-            },
-            {
-              "restaurant_name": "京都勝牛",
-              "shop_no": "B1樓 B129",
-              "title": "咪嘥嘢食店",
-              "offer_type": "訂座折扣",
-              "discount_tag": "咪嘥嘢食店",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS0gdOC00",
-              "image": "https://static5.orstatic.com/userphoto3/photo/2Y/2C85/0GMY1OCF145FFED4BF3DD6mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 816810
-            },
-            {
-              "restaurant_name": "Kuni Kuni Cafe Lounge",
-              "shop_no": "7樓 703B",
-              "title": "咪嘥嘢食店",
-              "offer_type": "訂座折扣",
-              "discount_tag": "咪嘥嘢食店",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS0R6CF00",
-              "image": "https://static8.orstatic.com/userphoto3/photo/2V/29QU/0G5AVB9F231EB78297D288mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 1008492
-            },
-            {
-              "restaurant_name": "自己人",
-              "shop_no": "7樓 L703A",
-              "title": "咪嘥嘢食店",
-              "offer_type": "訂座折扣",
-              "discount_tag": "咪嘥嘢食店",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS0TZ0F00",
-              "image": "https://static5.orstatic.com/userphoto3/photo/2Y/2BUE/0GK89058FC69406C740782mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 995446
-            },
-            {
               "restaurant_name": "유명진의 육미정담 肉味情談",
               "shop_no": "5樓 L506",
               "title": "咪嘥嘢食店",
@@ -1863,22 +1815,6 @@
               "poi_id": 869028
             },
             {
-              "restaurant_name": "翡翠拉麵小籠包",
-              "shop_no": "2樓 L214",
-              "title": "咪嘥嘢食店",
-              "offer_type": "訂座折扣",
-              "discount_tag": "咪嘥嘢食店",
-              "start_date": "2026-12-04",
-              "end_date": "2027-01-03",
-              "openrice_url": "https://s.openrice.com/QrbS0w70C00",
-              "image": "https://static7.orstatic.com/userphoto2/photo/2B/1UAQ/0D3GAY4A8EAAC5C335BF3Emx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-12-04",
-              "poi_id": 815336
-            },
-            {
               "restaurant_name": "米炊",
               "shop_no": "G樓 G002",
               "title": "咪嘥嘢食店",
@@ -2005,6 +1941,86 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-12",
               "poi_id": 821472
+            },
+            {
+              "restaurant_name": "京都勝牛",
+              "shop_no": "B1樓 B129",
+              "title": "咪嘥嘢食店",
+              "offer_type": "訂座折扣",
+              "discount_tag": "咪嘥嘢食店",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0gdOC00",
+              "image": "https://static5.orstatic.com/userphoto3/photo/2Y/2C85/0GMY1OCF145FFED4BF3DD6mx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 816810
+            },
+            {
+              "restaurant_name": "nana's green tea",
+              "shop_no": "B1樓 B128",
+              "title": "咪嘥嘢食店",
+              "offer_type": "訂座折扣",
+              "discount_tag": "咪嘥嘢食店",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS00dOC00",
+              "image": "https://static7.orstatic.com/userphoto3/photo/2Y/2CFY/0GOHH27D4CD3ED8A432316mx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 816642
+            },
+            {
+              "restaurant_name": "Kuni Kuni Cafe Lounge",
+              "shop_no": "7樓 703B",
+              "title": "咪嘥嘢食店",
+              "offer_type": "訂座折扣",
+              "discount_tag": "咪嘥嘢食店",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0R6CF00",
+              "image": "https://static8.orstatic.com/userphoto3/photo/2V/29QU/0G5AVB9F231EB78297D288mx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 1008492
+            },
+            {
+              "restaurant_name": "泰沾麵",
+              "shop_no": "2樓 L205",
+              "title": "咪嘥嘢食店",
+              "offer_type": "訂座折扣",
+              "discount_tag": "咪嘥嘢食店",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0auWC00",
+              "image": "https://static8.orstatic.com/userphoto2/photo/2C/1UOY/0D69ENAC8ADAFB00BD5C2Cmx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 821395
+            },
+            {
+              "restaurant_name": "NAM NAM VIETNAMESE CUISINE",
+              "shop_no": "1樓 L119",
+              "title": "[恒生信用卡$1加碟餸] 沙嗲雞肉串燒(兩串)",
+              "offer_type": "信用卡優惠",
+              "discount_tag": "$1",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0eOWC00",
+              "image": "https://static5.orstatic.com/userphoto2/photo/2B/1UB6/0D3JLKBD4A4C45AA8A03F0mx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 821409
             }
           ]
         },
@@ -2062,22 +2078,6 @@
             "official_url": "https://www.festivalwalk.com.hk/zh-hk/happenings/welcome-pets"
           },
           "dining_offers": [
-            {
-              "restaurant_name": "温野菜",
-              "shop_no": "LG1樓 G1-29",
-              "title": "少鹽少糖食店",
-              "offer_type": "訂座折扣",
-              "discount_tag": "少鹽少糖食店",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS0b68800",
-              "image": "https://static5.orstatic.com/userphoto/photo/N/IKT/03O448B3821D76A1FD0971mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 549524
-            },
             {
               "restaurant_name": "敏華冰廳",
               "shop_no": "2/F L2-28",
@@ -2333,6 +2333,38 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-09",
               "poi_id": 674036
+            },
+            {
+              "restaurant_name": "温野菜",
+              "shop_no": "LG1樓 G1-29",
+              "title": "少鹽少糖食店",
+              "offer_type": "訂座折扣",
+              "discount_tag": "少鹽少糖食店",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0b68800",
+              "image": "https://static5.orstatic.com/userphoto/photo/N/IKT/03O448B3821D76A1FD0971mx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 549524
+            },
+            {
+              "restaurant_name": "丼吉日式吉列豬排專門店",
+              "shop_no": "UG層 19",
+              "title": "咪嘥嘢食店",
+              "offer_type": "訂座折扣",
+              "discount_tag": "咪嘥嘢食店",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS08bqA00",
+              "image": "https://static5.orstatic.com/userphoto2/photo/1C/126C/07JH1G98C14E4571DAA7D4mx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 679202
             }
           ]
         },
@@ -2628,22 +2660,6 @@
           },
           "dining_offers": [
             {
-              "restaurant_name": "鴻福堂",
-              "shop_no": "3樓 3133A",
-              "title": "[買一送一]自家湯電子券 (共2張)(即買即用)",
-              "offer_type": "訂座折扣",
-              "discount_tag": "買一送一",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS0TgC800",
-              "image": "https://static6.orstatic.com/userphoto2/photo/1F/14N2/08104L55AB0B90A0144C08mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 566134
-            },
-            {
               "restaurant_name": "米線陣",
               "shop_no": "1樓 1112",
               "title": "少鹽少糖食店",
@@ -2868,22 +2884,6 @@
               "poi_id": 466877
             },
             {
-              "restaurant_name": "木兆小品",
-              "shop_no": "UG2樓 U210-U213",
-              "title": "【亞洲國際餐飲集團】$50現金券",
-              "offer_type": "餐飲券",
-              "discount_tag": "$50",
-              "start_date": "2026-12-11",
-              "end_date": "2027-01-10",
-              "openrice_url": "https://s.openrice.com/QrbS0OE0900",
-              "image": "https://static6.orstatic.com/userphoto3/photo/2P/24OH/0F5A192F37A02753F4E84Dmx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-12-11",
-              "poi_id": 647264
-            },
-            {
               "restaurant_name": "NabeGo",
               "shop_no": "3樓 3104",
               "title": "【亞洲國際餐飲集團】$50現金券",
@@ -2898,6 +2898,22 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-12",
               "poi_id": 1008576
+            },
+            {
+              "restaurant_name": "鴻福堂",
+              "shop_no": "3樓 3133A",
+              "title": "[買一送一]自家湯電子券 (共2張)(即買即用)",
+              "offer_type": "訂座折扣",
+              "discount_tag": "買一送一",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0TgC800",
+              "image": "https://static6.orstatic.com/userphoto2/photo/1F/14N2/08104L55AB0B90A0144C08mx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 566134
             }
           ]
         },
@@ -4210,22 +4226,6 @@
             {
               "restaurant_name": "太興",
               "shop_no": "1樓 102",
-              "title": "少鹽少糖食店",
-              "offer_type": "訂座折扣",
-              "discount_tag": "少鹽少糖食店",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS05UK200",
-              "image": "https://static5.orstatic.com/userphoto/photo/I/EVJ/02XS8O3FF370A53E1AEC32mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 189717
-            },
-            {
-              "restaurant_name": "太興",
-              "shop_no": "1樓 102",
               "title": "[太興、靠得住、敏華冰廳]  $50 現金券 (即買即用)",
               "offer_type": "餐飲券",
               "discount_tag": "$50",
@@ -4350,22 +4350,6 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-11-18",
               "poi_id": 170700
-            },
-            {
-              "restaurant_name": "敏華冰廳",
-              "shop_no": "地下 G01B",
-              "title": "[太興、靠得住、敏華冰廳]  $50 現金券 (即買即用)",
-              "offer_type": "餐飲券",
-              "discount_tag": "$50",
-              "start_date": "2026-11-27",
-              "end_date": "2026-12-27",
-              "openrice_url": "https://s.openrice.com/QrbS0hTKB00",
-              "image": "https://static6.orstatic.com/userphoto2/photo/21/1M93/0BI8QP6B428B3144B55733mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-27",
-              "poi_id": 775597
             },
             {
               "restaurant_name": "大家樂",
@@ -5316,22 +5300,6 @@
           },
           "dining_offers": [
             {
-              "restaurant_name": "王子私房菜",
-              "shop_no": "L1樓 1045-1046",
-              "title": "以「連結里賞」賺里數",
-              "offer_type": "訂座折扣",
-              "discount_tag": "以「連結里賞」賺里數",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS02ZS800",
-              "image": "https://static8.orstatic.com/userphoto3/photo/2K/213E/0EFS8J9040234B2FD47646mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 538378
-            },
-            {
               "restaurant_name": "錦麗",
               "shop_no": "L1樓 A161",
               "title": "$50現金劵 (即買即用)",
@@ -5668,22 +5636,6 @@
               "poi_id": 538413
             },
             {
-              "restaurant_name": "綠茶餐廳",
-              "shop_no": "L1樓 1073",
-              "title": "[恒生信用卡$1加碟餸] 麵包誘惑 (一份)",
-              "offer_type": "信用卡優惠",
-              "discount_tag": "$1",
-              "start_date": "2026-12-10",
-              "end_date": "2027-01-09",
-              "openrice_url": "https://s.openrice.com/QrbS0cI8H00",
-              "image": "https://static5.orstatic.com/userphoto3/photo/2Z/2CZ8/0GSAJ0C671C0BDCC1B5203mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-12-10",
-              "poi_id": 1122969
-            },
-            {
               "restaurant_name": "翠園",
               "shop_no": "L2樓 2039",
               "title": "【香港美心集團】$50現金券 (1套10張) (即買即用)",
@@ -5698,6 +5650,22 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-12",
               "poi_id": 555141
+            },
+            {
+              "restaurant_name": "王子私房菜",
+              "shop_no": "L1樓 1045-1046",
+              "title": "以「連結里賞」賺里數",
+              "offer_type": "訂座折扣",
+              "discount_tag": "以「連結里賞」賺里數",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS02ZS800",
+              "image": "https://static8.orstatic.com/userphoto3/photo/2K/213E/0EFS8J9040234B2FD47646mx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 538378
             }
           ]
         },
@@ -5734,38 +5702,6 @@
             "official_url": "https://www.yuenlongplaza.com/information/%e6%8e%a8%e5%bb%a3%e6%b4%bb%e5%8b%95%e6%a2%9d%e6%ac%be%e5%8f%8a%e7%b4%b0%e5%89%87/"
           },
           "dining_offers": [
-            {
-              "restaurant_name": "百份百餐廳",
-              "shop_no": "2樓 277-290",
-              "title": "咪嘥嘢食店",
-              "offer_type": "訂座折扣",
-              "discount_tag": "咪嘥嘢食店",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS0E7uD00",
-              "image": "https://static7.orstatic.com/userphoto3/photo/2P/24O2/0F572Y2E4A262A7F665A64mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 884280
-            },
-            {
-              "restaurant_name": "元気寿司",
-              "shop_no": "3樓 316-320",
-              "title": "【香港美心集團】$50現金券 (1套10張) (即買即用)",
-              "offer_type": "餐飲券",
-              "discount_tag": "$50",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS0PqC000",
-              "image": "https://static5.orstatic.com/userphoto/photo/3/2QH/00JGCG0984F90E57226B8Fmx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 17255
-            },
             {
               "restaurant_name": "元気寿司",
               "shop_no": "3樓 316-320",
@@ -5975,22 +5911,6 @@
               "poi_id": 16550
             },
             {
-              "restaurant_name": "百份百餐廳",
-              "shop_no": "2樓 277-290",
-              "title": "【亞洲國際餐飲集團】$50現金券",
-              "offer_type": "餐飲券",
-              "discount_tag": "$50",
-              "start_date": "2026-12-03",
-              "end_date": "2027-01-02",
-              "openrice_url": "https://s.openrice.com/QrbS0E7uD00",
-              "image": "https://static7.orstatic.com/userphoto3/photo/2P/24O2/0F572Y2E4A262A7F665A64mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-12-03",
-              "poi_id": 884280
-            },
-            {
               "restaurant_name": "意樂餐廳",
               "shop_no": "2樓 277-290",
               "title": "【亞洲國際餐飲集團】$50現金券",
@@ -6085,6 +6005,22 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-12",
               "poi_id": 1007762
+            },
+            {
+              "restaurant_name": "元気寿司",
+              "shop_no": "3樓 316-320",
+              "title": "【香港美心集團】$50現金券 (1套10張) (即買即用)",
+              "offer_type": "餐飲券",
+              "discount_tag": "$50",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0PqC000",
+              "image": "https://static5.orstatic.com/userphoto/photo/3/2QH/00JGCG0984F90E57226B8Fmx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 17255
             }
           ]
         }
@@ -6126,22 +6062,6 @@
             "official_url": "https://www.sheungshuicentre.com/en/"
           },
           "dining_offers": [
-            {
-              "restaurant_name": "大家樂",
-              "shop_no": "3樓 24",
-              "title": "少鹽少糖食店",
-              "offer_type": "訂座折扣",
-              "discount_tag": "少鹽少糖食店",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS0Qci700",
-              "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=500",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 486250
-            },
             {
               "restaurant_name": "錦麗",
               "shop_no": "4/F 405-406",
@@ -6269,6 +6189,22 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-12",
               "poi_id": 178017
+            },
+            {
+              "restaurant_name": "大家樂",
+              "shop_no": "3樓 24",
+              "title": "少鹽少糖食店",
+              "offer_type": "訂座折扣",
+              "discount_tag": "少鹽少糖食店",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0Qci700",
+              "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=500",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 486250
             }
           ]
         },
@@ -6820,6 +6756,22 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-09",
               "poi_id": 757698
+            },
+            {
+              "restaurant_name": "牛奶冰室",
+              "shop_no": "2樓 235-240",
+              "title": "【亞洲國際餐飲集團】$50現金券",
+              "offer_type": "餐飲券",
+              "discount_tag": "$50",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0FtuD00",
+              "image": "https://static6.orstatic.com/userphoto3/photo/2P/24OK/0F5ANT1A0AD978F75A43CDmx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 884287
             }
           ]
         },
@@ -7359,6 +7311,22 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-11",
               "poi_id": 871912
+            },
+            {
+              "restaurant_name": "Bivacco",
+              "shop_no": "LG樓 G09",
+              "title": "咪嘥嘢食店",
+              "offer_type": "訂座折扣",
+              "discount_tag": "咪嘥嘢食店",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0I4y6W0",
+              "image": "https://static6.orstatic.com/userphoto3/photo/2L/221U/0EML69F7F5A5F9B648C2B7mx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 872264
             }
           ]
         },
@@ -7870,20 +7838,20 @@
               "poi_id": 882583
             },
             {
-              "restaurant_name": "駟馬拖車潮汕飯店",
-              "shop_no": "1樓 5-8",
-              "title": "少鹽少糖食店",
+              "restaurant_name": "Bivacco",
+              "shop_no": "LG樓 G09",
+              "title": "咪嘥嘢食店",
               "offer_type": "訂座折扣",
-              "discount_tag": "少鹽少糖食店",
-              "start_date": "2026-12-09",
-              "end_date": "2027-01-08",
-              "openrice_url": "https://s.openrice.com/QrbS08KmB00",
-              "image": "https://static5.orstatic.com/userphoto2/photo/1Q/1D6R/09PS2S03ED7C2CAD7C26DDmx.jpg",
+              "discount_tag": "咪嘥嘢食店",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0I4y6W0",
+              "image": "https://static6.orstatic.com/userphoto3/photo/2L/221U/0EML69F7F5A5F9B648C2B7mx.jpg",
               "status": "active",
               "lifecycle_status": "active",
               "source": "openrice_daily_sync",
-              "synced_at": "2026-12-09",
-              "poi_id": 740385
+              "synced_at": "2026-12-13",
+              "poi_id": 872264
             }
           ]
         },
@@ -8193,22 +8161,6 @@
               "poi_id": 867450
             },
             {
-              "restaurant_name": "百份百餐廳",
-              "shop_no": "層 9",
-              "title": "【亞洲國際餐飲集團】$50現金券",
-              "offer_type": "餐飲券",
-              "discount_tag": "$50",
-              "start_date": "2026-12-03",
-              "end_date": "2027-01-02",
-              "openrice_url": "https://s.openrice.com/QrbS0rgWA00",
-              "image": "https://static8.orstatic.com/userphoto3/photo/2P/24O2/0F572NA7FD17FAAED5629Emx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-12-03",
-              "poi_id": 698582
-            },
-            {
               "restaurant_name": "大家樂",
               "shop_no": "1樓 109",
               "title": "少鹽少糖食店",
@@ -8273,20 +8225,20 @@
               "poi_id": 718592
             },
             {
-              "restaurant_name": "駟馬拖車潮汕飯店",
-              "shop_no": "1樓 5-8",
-              "title": "少鹽少糖食店",
+              "restaurant_name": "Bivacco",
+              "shop_no": "LG樓 G09",
+              "title": "咪嘥嘢食店",
               "offer_type": "訂座折扣",
-              "discount_tag": "少鹽少糖食店",
-              "start_date": "2026-12-09",
-              "end_date": "2027-01-08",
-              "openrice_url": "https://s.openrice.com/QrbS08KmB00",
-              "image": "https://static5.orstatic.com/userphoto2/photo/1Q/1D6R/09PS2S03ED7C2CAD7C26DDmx.jpg",
+              "discount_tag": "咪嘥嘢食店",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0I4y6W0",
+              "image": "https://static6.orstatic.com/userphoto3/photo/2L/221U/0EML69F7F5A5F9B648C2B7mx.jpg",
               "status": "active",
               "lifecycle_status": "active",
               "source": "openrice_daily_sync",
-              "synced_at": "2026-12-09",
-              "poi_id": 740385
+              "synced_at": "2026-12-13",
+              "poi_id": 872264
             }
           ]
         },
@@ -8860,22 +8812,6 @@
               "poi_id": 683161
             },
             {
-              "restaurant_name": "駟馬拖車潮汕飯店",
-              "shop_no": "1樓 5-8",
-              "title": "少鹽少糖食店",
-              "offer_type": "訂座折扣",
-              "discount_tag": "少鹽少糖食店",
-              "start_date": "2026-12-09",
-              "end_date": "2027-01-08",
-              "openrice_url": "https://s.openrice.com/QrbS08KmB00",
-              "image": "https://static5.orstatic.com/userphoto2/photo/1Q/1D6R/09PS2S03ED7C2CAD7C26DDmx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-12-09",
-              "poi_id": 740385
-            },
-            {
               "restaurant_name": "Dirty Skillet",
               "shop_no": "地下 G12",
               "title": "小浮誇幸福二人下午茶[2位用]",
@@ -9183,22 +9119,6 @@
               "poi_id": 452182
             },
             {
-              "restaurant_name": "駟馬拖車潮汕飯店",
-              "shop_no": "1樓 5-8",
-              "title": "少鹽少糖食店",
-              "offer_type": "訂座折扣",
-              "discount_tag": "少鹽少糖食店",
-              "start_date": "2026-12-09",
-              "end_date": "2027-01-08",
-              "openrice_url": "https://s.openrice.com/QrbS08KmB00",
-              "image": "https://static5.orstatic.com/userphoto2/photo/1Q/1D6R/09PS2S03ED7C2CAD7C26DDmx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-12-09",
-              "poi_id": 740385
-            },
-            {
               "restaurant_name": "譚仔雲南米線",
               "shop_no": "2樓 208",
               "title": "咪嘥嘢食店",
@@ -9245,6 +9165,22 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-12",
               "poi_id": 752457
+            },
+            {
+              "restaurant_name": "燒肉LIKE",
+              "shop_no": "3樓 322-323",
+              "title": "【香港美心集團】$100現金券 (1套10張) (即買即用)",
+              "offer_type": "餐飲券",
+              "discount_tag": "$100",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0uc4C00",
+              "image": "https://static7.orstatic.com/userphoto3/photo/2P/253I/0F892U8917EFF294E68094mx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 811490
             }
           ]
         }
@@ -9986,22 +9922,6 @@
           },
           "dining_offers": [
             {
-              "restaurant_name": "百芳池上便當",
-              "shop_no": "1樓 L1-12",
-              "title": "少鹽少糖食店",
-              "offer_type": "訂座折扣",
-              "discount_tag": "少鹽少糖食店",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS0dBCA00",
-              "image": "https://static5.orstatic.com/userphoto2/photo/1I/16S5/08G87C9C06181ABDC69353mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 701340
-            },
-            {
               "restaurant_name": "燒肉LIKE",
               "shop_no": "1樓 L1-9",
               "title": "【香港美心集團】$50現金券 (1套10張) (即買即用)",
@@ -10256,6 +10176,22 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-12",
               "poi_id": 744898
+            },
+            {
+              "restaurant_name": "百芳池上便當",
+              "shop_no": "1樓 L1-12",
+              "title": "少鹽少糖食店",
+              "offer_type": "訂座折扣",
+              "discount_tag": "少鹽少糖食店",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0dBCA00",
+              "image": "https://static5.orstatic.com/userphoto2/photo/1I/16S5/08G87C9C06181ABDC69353mx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 701340
             }
           ]
         },
@@ -10617,22 +10553,6 @@
               "poi_id": 143148
             },
             {
-              "restaurant_name": "牧羊少年咖啡館",
-              "shop_no": "2樓 2151",
-              "title": "咪嘥嘢食店",
-              "offer_type": "訂座折扣",
-              "discount_tag": "咪嘥嘢食店",
-              "start_date": "2026-11-15",
-              "end_date": "2026-12-15",
-              "openrice_url": "https://s.openrice.com/QrbS0xcuA00",
-              "image": "https://static6.orstatic.com/userphoto3/photo/2J/2068/0E989X54CC5992BE009A11mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-15",
-              "poi_id": 683758
-            },
-            {
               "restaurant_name": "明谷",
               "shop_no": "3樓 3215",
               "title": "【香港美心集團】$100現金券 (1套10張) (即買即用)",
@@ -10743,22 +10663,6 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-11-26",
               "poi_id": 888192
-            },
-            {
-              "restaurant_name": "翡翠拉麵小籠包",
-              "shop_no": "2樓 2131",
-              "title": "少鹽少糖食店",
-              "offer_type": "訂座折扣",
-              "discount_tag": "少鹽少糖食店",
-              "start_date": "2026-11-26",
-              "end_date": "2026-12-26",
-              "openrice_url": "https://s.openrice.com/QrbS02MK000",
-              "image": "https://static5.orstatic.com/userphoto2/photo/12/UBU/05ZOAO117C946614810937mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-26",
-              "poi_id": 25865
             },
             {
               "restaurant_name": "明谷",
@@ -11290,6 +11194,22 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-12",
               "poi_id": 1114339
+            },
+            {
+              "restaurant_name": "元気寿司",
+              "shop_no": "1樓 33-34",
+              "title": "【香港美心集團】$50現金券 (1套10張) (即買即用)",
+              "offer_type": "餐飲券",
+              "discount_tag": "$50",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0LBGA00",
+              "image": "https://static5.orstatic.com/userphoto2/photo/1P/1CQ6/09MI80F6F4D72B4CB6C1D3mx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 701524
             }
           ]
         },
@@ -11373,22 +11293,6 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-11-15",
               "poi_id": 785849
-            },
-            {
-              "restaurant_name": "牧羊少年咖啡館",
-              "shop_no": "2樓 2151",
-              "title": "咪嘥嘢食店",
-              "offer_type": "訂座折扣",
-              "discount_tag": "咪嘥嘢食店",
-              "start_date": "2026-11-15",
-              "end_date": "2026-12-15",
-              "openrice_url": "https://s.openrice.com/QrbS0xcuA00",
-              "image": "https://static6.orstatic.com/userphoto3/photo/2J/2068/0E989X54CC5992BE009A11mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-15",
-              "poi_id": 683758
             },
             {
               "restaurant_name": "明谷",
@@ -11671,22 +11575,6 @@
           },
           "dining_offers": [
             {
-              "restaurant_name": "星巴克咖啡",
-              "shop_no": "地下 G20",
-              "title": "【香港美心集團】$50現金券 (1套10張) (即買即用)",
-              "offer_type": "餐飲券",
-              "discount_tag": "$50",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS0XUy4W0",
-              "image": "https://static5.orstatic.com/userphoto2/photo/16/XGR/06LZ8OA09E791B826EDA13mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 651141
-            },
-            {
               "restaurant_name": "燒肉LIKE",
               "shop_no": "2樓 216-217",
               "title": "【香港美心集團】$50現金券 (1套10張) (即買即用)",
@@ -11861,6 +11749,38 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-10",
               "poi_id": 892479
+            },
+            {
+              "restaurant_name": "星巴克咖啡",
+              "shop_no": "地下 G20",
+              "title": "【香港美心集團】$50現金券 (1套10張) (即買即用)",
+              "offer_type": "餐飲券",
+              "discount_tag": "$50",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0XUy4W0",
+              "image": "https://static5.orstatic.com/userphoto2/photo/16/XGR/06LZ8OA09E791B826EDA13mx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 651141
+            },
+            {
+              "restaurant_name": "Oliver's Super Sandwiches",
+              "shop_no": "地下 G10",
+              "title": "少鹽少糖食店",
+              "offer_type": "訂座折扣",
+              "discount_tag": "少鹽少糖食店",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0ZKqH00",
+              "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=500",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 1133965
             }
           ]
         },
@@ -11897,22 +11817,6 @@
             "official_url": "https://www.cityplaza.com/zh-hk/about-cityplaza/services"
           },
           "dining_offers": [
-            {
-              "restaurant_name": "大師兄銷魂麵舖",
-              "shop_no": "1樓 148",
-              "title": "咪嘥嘢食店",
-              "offer_type": "訂座折扣",
-              "discount_tag": "咪嘥嘢食店",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS0UquD00",
-              "image": "https://static6.orstatic.com/userphoto3/photo/2L/224P/0EN5G561EBD8E77893FEE9mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 872059
-            },
             {
               "restaurant_name": "椰小盅燉湯專門店",
               "shop_no": "1樓 L106",
@@ -12280,6 +12184,38 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-12",
               "poi_id": 449442
+            },
+            {
+              "restaurant_name": "Terrace in seaside",
+              "shop_no": "2樓 222A",
+              "title": "咪嘥嘢食店",
+              "offer_type": "訂座折扣",
+              "discount_tag": "咪嘥嘢食店",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0010H00",
+              "image": "https://static8.orstatic.com/userphoto3/photo/2Y/2CGH/0GOL67E6B326958C7BBE4Emx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 1118208
+            },
+            {
+              "restaurant_name": "大師兄銷魂麵舖",
+              "shop_no": "1樓 148",
+              "title": "咪嘥嘢食店",
+              "offer_type": "訂座折扣",
+              "discount_tag": "咪嘥嘢食店",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0UquD00",
+              "image": "https://static6.orstatic.com/userphoto3/photo/2L/224P/0EN5G561EBD8E77893FEE9mx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 872059
             }
           ]
         },
@@ -12719,22 +12655,6 @@
             "official_url": "https://www.paradise-mall.com.hk/tch/terms-of-use"
           },
           "dining_offers": [
-            {
-              "restaurant_name": "元気寿司",
-              "shop_no": "地下 G51-52",
-              "title": "【香港美心集團】$50現金券 (1套10張) (即買即用)",
-              "offer_type": "餐飲券",
-              "discount_tag": "$50",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS0H7i200",
-              "image": "https://static7.orstatic.com/userphoto/photo/7/689/018AOICA87D3A0F0D5FEFAmx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 162628
-            },
             {
               "restaurant_name": "太興",
               "shop_no": "地下 G37",
@@ -13182,6 +13102,54 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-12",
               "poi_id": 994854
+            },
+            {
+              "restaurant_name": "譚仔三哥米線",
+              "shop_no": "G/F G56",
+              "title": "$50現金券（即買即用）",
+              "offer_type": "餐飲券",
+              "discount_tag": "$50",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0vH8700",
+              "image": "https://static6.orstatic.com/userphoto/photo/A/8M6/01P9NP41B66E835AA25A5Amx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 463589
+            },
+            {
+              "restaurant_name": "元気寿司",
+              "shop_no": "地下 G51-52",
+              "title": "【香港美心集團】$50現金券 (1套10張) (即買即用)",
+              "offer_type": "餐飲券",
+              "discount_tag": "$50",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0H7i200",
+              "image": "https://static7.orstatic.com/userphoto/photo/7/689/018AOICA87D3A0F0D5FEFAmx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 162628
+            },
+            {
+              "restaurant_name": "Terrace in seaside",
+              "shop_no": "2樓 222A",
+              "title": "咪嘥嘢食店",
+              "offer_type": "訂座折扣",
+              "discount_tag": "咪嘥嘢食店",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0010H00",
+              "image": "https://static8.orstatic.com/userphoto3/photo/2Y/2CGH/0GOL67E6B326958C7BBE4Emx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 1118208
             }
           ]
         }
@@ -13223,22 +13191,6 @@
             "official_url": "https://www.homesquare.com.hk/zh-hant/concierge"
           },
           "dining_offers": [
-            {
-              "restaurant_name": "丼丼屋",
-              "shop_no": "5樓 502",
-              "title": "【香港美心集團】$100現金券 (1套10張) (即買即用)",
-              "offer_type": "餐飲券",
-              "discount_tag": "$100",
-              "start_date": "2026-11-18",
-              "end_date": "2026-12-18",
-              "openrice_url": "https://s.openrice.com/QrbS0GZ4900",
-              "image": "https://static7.orstatic.com/userphoto2/photo/X/Q8Z/056NZU551701D9AC3D5B9Fmx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-18",
-              "poi_id": 602434
-            },
             {
               "restaurant_name": "元気寿司",
               "shop_no": "5樓 502",
@@ -13430,22 +13382,6 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-11-26",
               "poi_id": 763404
-            },
-            {
-              "restaurant_name": "丼丼屋",
-              "shop_no": "5樓 502",
-              "title": "【香港美心集團】$50現金券 (1套10張) (即買即用)",
-              "offer_type": "餐飲券",
-              "discount_tag": "$50",
-              "start_date": "2026-11-27",
-              "end_date": "2026-12-27",
-              "openrice_url": "https://s.openrice.com/QrbS0GZ4900",
-              "image": "https://static7.orstatic.com/userphoto2/photo/X/Q8Z/056NZU551701D9AC3D5B9Fmx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-27",
-              "poi_id": 602434
             },
             {
               "restaurant_name": "元気寿司",
@@ -13731,38 +13667,6 @@
             "official_url": "https://www.thewaimall.com/tch/facilities-and-services"
           },
           "dining_offers": [
-            {
-              "restaurant_name": "noc",
-              "shop_no": "4樓 430",
-              "title": "$50現金券 (即買即用)",
-              "offer_type": "餐飲券",
-              "discount_tag": "$50",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS0XaeC00",
-              "image": "https://static5.orstatic.com/userphoto2/photo/29/1SGJ/0CQDJOE66A95F6B49FB143mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 805510
-            },
-            {
-              "restaurant_name": "華御結",
-              "shop_no": "4樓 416A",
-              "title": "$25現金券 (即買即用)",
-              "offer_type": "餐飲券",
-              "discount_tag": "$25",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS0YrCC00",
-              "image": "https://static8.orstatic.com/userphoto2/photo/29/1SGO/0CQENF2876F60723359046mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 807819
-            },
             {
               "restaurant_name": "綠茶餐廳",
               "shop_no": "3樓 321A",
@@ -14258,6 +14162,38 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-12",
               "poi_id": 807621
+            },
+            {
+              "restaurant_name": "noc",
+              "shop_no": "4樓 430",
+              "title": "$50現金券 (即買即用)",
+              "offer_type": "餐飲券",
+              "discount_tag": "$50",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0XaeC00",
+              "image": "https://static5.orstatic.com/userphoto2/photo/29/1SGJ/0CQDJOE66A95F6B49FB143mx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 805510
+            },
+            {
+              "restaurant_name": "華御結",
+              "shop_no": "4樓 416A",
+              "title": "$25現金券 (即買即用)",
+              "offer_type": "餐飲券",
+              "discount_tag": "$25",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0YrCC00",
+              "image": "https://static8.orstatic.com/userphoto2/photo/29/1SGO/0CQENF2876F60723359046mx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 807819
             }
           ]
         },
@@ -14402,22 +14338,6 @@
             "official_url": "https://www.newtownplaza.com.hk/zh-hant/pet-friendly/"
           },
           "dining_offers": [
-            {
-              "restaurant_name": "樂天皇朝",
-              "shop_no": "1樓 A132",
-              "title": "【樂天皇朝】$100現金券 **無限兌換**",
-              "offer_type": "餐飲券",
-              "discount_tag": "$100",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS07K4F00",
-              "image": "https://static6.orstatic.com/userphoto3/photo/2U/28V4/0FZ1DT5F3271D672F55637mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 999709
-            },
             {
               "restaurant_name": "SHAKE SHACK",
               "shop_no": "1樓 153-154",
@@ -15443,22 +15363,6 @@
           },
           "dining_offers": [
             {
-              "restaurant_name": "千両",
-              "shop_no": "2樓 2002",
-              "title": "【香港美心集團】$50現金券 (1套10張) (即買即用)",
-              "offer_type": "餐飲券",
-              "discount_tag": "$50",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS0Qni800",
-              "image": "https://static8.orstatic.com/userphoto2/photo/2C/1V5N/0D9K8N5DF14616566392E0mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 531307
-            },
-            {
               "restaurant_name": "QUE",
               "shop_no": "1樓 1028A",
               "title": "咪嘥嘢食店",
@@ -15905,6 +15809,38 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-12",
               "poi_id": 19480
+            },
+            {
+              "restaurant_name": "HABITŪ",
+              "shop_no": "1樓 1001",
+              "title": "咪嘥嘢食店",
+              "offer_type": "訂座折扣",
+              "discount_tag": "咪嘥嘢食店",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0iYy7W0",
+              "image": "https://static6.orstatic.com/userphoto3/photo/2T/286D/0FU58H72F7874D17B05375mx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 995250
+            },
+            {
+              "restaurant_name": "千両",
+              "shop_no": "2樓 2002",
+              "title": "【香港美心集團】$50現金券 (1套10張) (即買即用)",
+              "offer_type": "餐飲券",
+              "discount_tag": "$50",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0Qni800",
+              "image": "https://static8.orstatic.com/userphoto2/photo/2C/1V5N/0D9K8N5DF14616566392E0mx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 531307
             }
           ]
         },
@@ -16457,22 +16393,6 @@
               "poi_id": 1124454
             },
             {
-              "restaurant_name": "阿閒泰",
-              "shop_no": "2樓 219",
-              "title": "[恒生信用卡$1加碟餸]泰式魚露炸單骨雞翼(六件)",
-              "offer_type": "信用卡優惠",
-              "discount_tag": "$1",
-              "start_date": "2026-12-10",
-              "end_date": "2027-01-09",
-              "openrice_url": "https://s.openrice.com/QrbS0vie900",
-              "image": "https://static6.orstatic.com/userphoto2/photo/1B/11NU/07FTLTC8427FB18ACB565Dmx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-12-10",
-              "poi_id": 641766
-            },
-            {
               "restaurant_name": "Chatterbox Café",
               "shop_no": "B1樓 B110",
               "title": "咪嘥嘢食店",
@@ -16525,22 +16445,6 @@
             "official_url": "https://www.the-one.hk/"
           },
           "dining_offers": [
-            {
-              "restaurant_name": "ROYAL INN",
-              "shop_no": "1樓 L121",
-              "title": "【Royal Inn Group】$100現金券 (4間餐廳適用)(即買即用)",
-              "offer_type": "餐飲券",
-              "discount_tag": "$100",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS0dw8B00",
-              "image": "https://static7.orstatic.com/userphoto3/photo/36/2I7Q/0HTJ3205EF25AB163E3CDAmx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 762527
-            },
             {
               "restaurant_name": "享慢煮意",
               "shop_no": "6樓 L608",
@@ -16748,6 +16652,22 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-12",
               "poi_id": 47795
+            },
+            {
+              "restaurant_name": "ROYAL INN",
+              "shop_no": "1樓 L121",
+              "title": "【Royal Inn Group】$100現金券 (4間餐廳適用)(即買即用)",
+              "offer_type": "餐飲券",
+              "discount_tag": "$100",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0dw8B00",
+              "image": "https://static7.orstatic.com/userphoto3/photo/36/2I7Q/0HTJ3205EF25AB163E3CDAmx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 762527
             }
           ]
         },
@@ -16995,22 +16915,6 @@
             "official_url": "https://www.olympiancity.com.hk/en/ServicesNFacilities"
           },
           "dining_offers": [
-            {
-              "restaurant_name": "疊囍居",
-              "shop_no": "UG樓 G97-98",
-              "title": "咪嘥嘢食店",
-              "offer_type": "訂座折扣",
-              "discount_tag": "咪嘥嘢食店",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS06vaC00",
-              "image": "https://static7.orstatic.com/userphoto2/photo/2F/1X2F/0DN5DMC620F9E32EDFEFDDmx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 825627
-            },
             {
               "restaurant_name": "敏華冰廳",
               "shop_no": "UG樓 G22",
@@ -17346,6 +17250,22 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-12",
               "poi_id": 748360
+            },
+            {
+              "restaurant_name": "疊囍居",
+              "shop_no": "UG樓 G97-98",
+              "title": "咪嘥嘢食店",
+              "offer_type": "訂座折扣",
+              "discount_tag": "咪嘥嘢食店",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS06vaC00",
+              "image": "https://static7.orstatic.com/userphoto2/photo/2F/1X2F/0DN5DMC620F9E32EDFEFDDmx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 825627
             }
           ]
         },
@@ -17623,6 +17543,38 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-12",
               "poi_id": 792570
+            },
+            {
+              "restaurant_name": "Smokehouse Grill",
+              "shop_no": "13樓 05",
+              "title": "咪嘥嘢食店",
+              "offer_type": "訂座折扣",
+              "discount_tag": "咪嘥嘢食店",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0DzS5W0",
+              "image": "https://static8.orstatic.com/userphoto3/photo/2J/206U/0E9CRV22717D2BE4D3B003mx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 781879
+            },
+            {
+              "restaurant_name": "Smile Gift",
+              "shop_no": "B2樓 07",
+              "title": "以「連結里賞」賺里數",
+              "offer_type": "訂座折扣",
+              "discount_tag": "以「連結里賞」賺里數",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0AzS400",
+              "image": "https://static7.orstatic.com/userphoto2/photo/23/1NXU/0BU8QM74F15F9325E003DEmx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 585259
             }
           ]
         },
@@ -17734,38 +17686,6 @@
             "official_url": "https://www.harbourcity.com.hk/tc/explore-hc/services-facilities/concierge/"
           },
           "dining_offers": [
-            {
-              "restaurant_name": "幸匠燒",
-              "shop_no": "4樓 E402",
-              "title": "以「連結里賞」賺里數",
-              "offer_type": "訂座折扣",
-              "discount_tag": "以「連結里賞」賺里數",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS0atuA00",
-              "image": "https://static7.orstatic.com/userphoto2/photo/1E/144E/07XBDE231D6558F2CF5DCEmx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 687763
-            },
-            {
-              "restaurant_name": "敘．小麵",
-              "shop_no": "3樓 3204A",
-              "title": "咪嘥嘢食店",
-              "offer_type": "訂座折扣",
-              "discount_tag": "咪嘥嘢食店",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS0e94D00",
-              "image": "https://static5.orstatic.com/userphoto3/photo/2P/250D/0F7MNC3E5D40A2672E68EAmx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 889248
-            },
             {
               "restaurant_name": "SAVVY",
               "shop_no": "3樓 3209A",
@@ -18389,6 +18309,54 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-11",
               "poi_id": 831209
+            },
+            {
+              "restaurant_name": "幸匠燒",
+              "shop_no": "4樓 E402",
+              "title": "以「連結里賞」賺里數",
+              "offer_type": "訂座折扣",
+              "discount_tag": "以「連結里賞」賺里數",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0atuA00",
+              "image": "https://static7.orstatic.com/userphoto2/photo/1E/144E/07XBDE231D6558F2CF5DCEmx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 687763
+            },
+            {
+              "restaurant_name": "Dan Ryan's Chicago Grill",
+              "shop_no": "3樓 T315",
+              "title": "咪嘥嘢食店",
+              "offer_type": "訂座折扣",
+              "discount_tag": "咪嘥嘢食店",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0Fm8000",
+              "image": "https://static8.orstatic.com/userphoto2/photo/T/MZ0/04JD1NC875E3B9D0EF0C70mx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 575
+            },
+            {
+              "restaurant_name": "敘．小麵",
+              "shop_no": "3樓 3204A",
+              "title": "咪嘥嘢食店",
+              "offer_type": "訂座折扣",
+              "discount_tag": "咪嘥嘢食店",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0e94D00",
+              "image": "https://static5.orstatic.com/userphoto3/photo/2P/250D/0F7MNC3E5D40A2672E68EAmx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 889248
             }
           ]
         }
@@ -18946,54 +18914,6 @@
           },
           "dining_offers": [
             {
-              "restaurant_name": "Mr.O",
-              "shop_no": "3樓 301",
-              "title": "[3-4位用]下午茶套餐 [已連服務費](即買即用)",
-              "offer_type": "訂座折扣",
-              "discount_tag": "[3-4位用]下午茶套餐 [已連服務費](即買即",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS06h0B00",
-              "image": "https://static5.orstatic.com/userphoto2/photo/1W/1IG1/0AR62O04C0D70022F88B7Emx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 765978
-            },
-            {
-              "restaurant_name": "INN - I’m Not Nothing",
-              "shop_no": "2樓 203",
-              "title": "【Royal Inn Group】$100現金券 (4間餐廳適用)(即買即用)",
-              "offer_type": "餐飲券",
-              "discount_tag": "$100",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS0KBiA00",
-              "image": "https://static7.orstatic.com/userphoto3/photo/32/2F1X/0H71QI308BE6078846EED3mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 703312
-            },
-            {
-              "restaurant_name": "Pickabowl",
-              "shop_no": "1樓 112",
-              "title": "咪嘥嘢食店",
-              "offer_type": "訂座折扣",
-              "discount_tag": "咪嘥嘢食店",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS0Nli900",
-              "image": "https://static7.orstatic.com/userphoto2/photo/26/1PN3/0C6CAU0DA9F5E436938517mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 654174
-            },
-            {
               "restaurant_name": "美心西餅",
               "shop_no": "1樓 127",
               "title": "【香港美心集團】$50現金券 (1套10張) (即買即用)",
@@ -19056,22 +18976,6 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-11-18",
               "poi_id": 48666
-            },
-            {
-              "restaurant_name": "大叔拉麵",
-              "shop_no": "3樓 314",
-              "title": "咪嘥嘢食店",
-              "offer_type": "訂座折扣",
-              "discount_tag": "咪嘥嘢食店",
-              "start_date": "2026-11-18",
-              "end_date": "2026-12-18",
-              "openrice_url": "https://s.openrice.com/QrbS0VbCB00",
-              "image": "https://static8.orstatic.com/userphoto2/photo/1R/1E5O/09WOCN3BAE2AF0A456A527mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-18",
-              "poi_id": 742270
             },
             {
               "restaurant_name": "元気寿司",
@@ -19344,6 +19248,38 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-12",
               "poi_id": 1119817
+            },
+            {
+              "restaurant_name": "INN - I’m Not Nothing",
+              "shop_no": "2樓 203",
+              "title": "【Royal Inn Group】$100現金券 (4間餐廳適用)(即買即用)",
+              "offer_type": "餐飲券",
+              "discount_tag": "$100",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0KBiA00",
+              "image": "https://static7.orstatic.com/userphoto3/photo/32/2F1X/0H71QI308BE6078846EED3mx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 703312
+            },
+            {
+              "restaurant_name": "Pickabowl",
+              "shop_no": "1樓 112",
+              "title": "咪嘥嘢食店",
+              "offer_type": "訂座折扣",
+              "discount_tag": "咪嘥嘢食店",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0Nli900",
+              "image": "https://static7.orstatic.com/userphoto2/photo/26/1PN3/0C6CAU0DA9F5E436938517mx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 654174
             }
           ]
         },
@@ -19380,38 +19316,6 @@
             "official_url": "https://www.aeonstores.com.hk/terms_of_use/"
           },
           "dining_offers": [
-            {
-              "restaurant_name": "Mr.O",
-              "shop_no": "3樓 301",
-              "title": "[3-4位用]下午茶套餐 [已連服務費](即買即用)",
-              "offer_type": "訂座折扣",
-              "discount_tag": "[3-4位用]下午茶套餐 [已連服務費](即買即",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS06h0B00",
-              "image": "https://static5.orstatic.com/userphoto2/photo/1W/1IG1/0AR62O04C0D70022F88B7Emx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 765978
-            },
-            {
-              "restaurant_name": "INN - I’m Not Nothing",
-              "shop_no": "2樓 203",
-              "title": "【Royal Inn Group】$100現金券 (4間餐廳適用)(即買即用)",
-              "offer_type": "餐飲券",
-              "discount_tag": "$100",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS0KBiA00",
-              "image": "https://static7.orstatic.com/userphoto3/photo/32/2F1X/0H71QI308BE6078846EED3mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 703312
-            },
             {
               "restaurant_name": "Mr.O",
               "shop_no": "3樓 301",
@@ -19475,22 +19379,6 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-11-17",
               "poi_id": 741169
-            },
-            {
-              "restaurant_name": "大叔拉麵",
-              "shop_no": "3樓 314",
-              "title": "咪嘥嘢食店",
-              "offer_type": "訂座折扣",
-              "discount_tag": "咪嘥嘢食店",
-              "start_date": "2026-11-18",
-              "end_date": "2026-12-18",
-              "openrice_url": "https://s.openrice.com/QrbS0VbCB00",
-              "image": "https://static8.orstatic.com/userphoto2/photo/1R/1E5O/09WOCN3BAE2AF0A456A527mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-18",
-              "poi_id": 742270
             },
             {
               "restaurant_name": "迎麵",
@@ -19683,6 +19571,22 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-12",
               "poi_id": 768808
+            },
+            {
+              "restaurant_name": "INN - I’m Not Nothing",
+              "shop_no": "2樓 203",
+              "title": "【Royal Inn Group】$100現金券 (4間餐廳適用)(即買即用)",
+              "offer_type": "餐飲券",
+              "discount_tag": "$100",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0KBiA00",
+              "image": "https://static7.orstatic.com/userphoto3/photo/32/2F1X/0H71QI308BE6078846EED3mx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 703312
             }
           ]
         },
@@ -20016,22 +19920,6 @@
               "poi_id": 861192
             },
             {
-              "restaurant_name": "綠茶餐廳",
-              "shop_no": "12樓 1202",
-              "title": "[恒生信用卡$1加碟餸] 麵包誘惑 (一份)",
-              "offer_type": "信用卡優惠",
-              "discount_tag": "$1",
-              "start_date": "2026-12-09",
-              "end_date": "2027-01-08",
-              "openrice_url": "https://s.openrice.com/QrbS04MWD00",
-              "image": "https://static6.orstatic.com/userphoto3/photo/2M/22CS/0EOQW1739E28D5C61F131Bmx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-12-09",
-              "poi_id": 878609
-            },
-            {
               "restaurant_name": "大榕樹下",
               "shop_no": "13樓 1301",
               "title": "咪嘥嘢食店",
@@ -20062,6 +19950,22 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-10",
               "poi_id": 1131374
+            },
+            {
+              "restaurant_name": "陳鵬鵬潮館",
+              "shop_no": "12樓 1201",
+              "title": "[恒生信用卡$1加碟餸] 陳皮紅豆沙(一份)",
+              "offer_type": "信用卡優惠",
+              "discount_tag": "$1",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0Dz8800",
+              "image": "https://static7.orstatic.com/userphoto3/photo/2Z/2D1K/0GSR8YE63CEDBC6323E22Cmx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 1106999
             }
           ]
         },
@@ -20372,6 +20276,22 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-10",
               "poi_id": 741836
+            },
+            {
+              "restaurant_name": "燒肉LIKE",
+              "shop_no": "3樓 322-323",
+              "title": "【香港美心集團】$100現金券 (1套10張) (即買即用)",
+              "offer_type": "餐飲券",
+              "discount_tag": "$100",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0uc4C00",
+              "image": "https://static7.orstatic.com/userphoto3/photo/2P/253I/0F892U8917EFF294E68094mx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 811490
             }
           ]
         },
@@ -20519,6 +20439,22 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-10",
               "poi_id": 885786
+            },
+            {
+              "restaurant_name": "燒肉LIKE",
+              "shop_no": "3樓 322-323",
+              "title": "【香港美心集團】$100現金券 (1套10張) (即買即用)",
+              "offer_type": "餐飲券",
+              "discount_tag": "$100",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0uc4C00",
+              "image": "https://static7.orstatic.com/userphoto3/photo/2P/253I/0F892U8917EFF294E68094mx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 811490
             }
           ]
         },
@@ -20686,22 +20622,6 @@
               "poi_id": 651533
             },
             {
-              "restaurant_name": "Greenhouse",
-              "shop_no": "10樓 1004",
-              "title": "咪嘥嘢食店",
-              "offer_type": "訂座折扣",
-              "discount_tag": "咪嘥嘢食店",
-              "start_date": "2026-12-01",
-              "end_date": "2026-12-31",
-              "openrice_url": "https://s.openrice.com/QrbS0VI4700",
-              "image": "https://static8.orstatic.com/userphoto2/photo/14/VY6/06B71BBF94D07F4EF9465Emx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-12-01",
-              "poi_id": 467325
-            },
-            {
               "restaurant_name": "PAN de PAIN Pancake & Sweets",
               "shop_no": "B2樓 B215",
               "title": "咪嘥嘢食店",
@@ -20782,22 +20702,6 @@
               "poi_id": 994362
             },
             {
-              "restaurant_name": "鍾廚",
-              "shop_no": "12樓 1201",
-              "title": "少鹽少糖食店",
-              "offer_type": "訂座折扣",
-              "discount_tag": "少鹽少糖食店",
-              "start_date": "2026-12-10",
-              "end_date": "2027-01-09",
-              "openrice_url": "https://s.openrice.com/QrbS0d24200",
-              "image": "https://static6.orstatic.com/userphoto3/photo/2L/224R/0EN5TT78EA9EA87CC53349mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-12-10",
-              "poi_id": 139676
-            },
-            {
               "restaurant_name": "粵藝館",
               "shop_no": "10樓 1001A",
               "title": "以「連結里賞」賺里數",
@@ -20876,6 +20780,22 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-12",
               "poi_id": 726623
+            },
+            {
+              "restaurant_name": "元気寿司",
+              "shop_no": "1樓 33-34",
+              "title": "【香港美心集團】$50現金券 (1套10張) (即買即用)",
+              "offer_type": "餐飲券",
+              "discount_tag": "$50",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0LBGA00",
+              "image": "https://static5.orstatic.com/userphoto2/photo/1P/1CQ6/09MI80F6F4D72B4CB6C1D3mx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 701524
             }
           ]
         },
@@ -21082,22 +21002,6 @@
               "poi_id": 667331
             },
             {
-              "restaurant_name": "Greenhouse",
-              "shop_no": "10樓 1004",
-              "title": "咪嘥嘢食店",
-              "offer_type": "訂座折扣",
-              "discount_tag": "咪嘥嘢食店",
-              "start_date": "2026-12-01",
-              "end_date": "2026-12-31",
-              "openrice_url": "https://s.openrice.com/QrbS0VI4700",
-              "image": "https://static8.orstatic.com/userphoto2/photo/14/VY6/06B71BBF94D07F4EF9465Emx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-12-01",
-              "poi_id": 467325
-            },
-            {
               "restaurant_name": "阿閒泰",
               "shop_no": "4樓 L4-06",
               "title": "[恒生信用卡$1加碟餸]泰式魚露炸單骨雞翼(6件)",
@@ -21114,22 +21018,6 @@
               "poi_id": 785262
             },
             {
-              "restaurant_name": "綠茶餐廳",
-              "shop_no": "12樓 1202",
-              "title": "[恒生信用卡$1加碟餸] 麵包誘惑 (一份)",
-              "offer_type": "信用卡優惠",
-              "discount_tag": "$1",
-              "start_date": "2026-12-09",
-              "end_date": "2027-01-08",
-              "openrice_url": "https://s.openrice.com/QrbS04MWD00",
-              "image": "https://static6.orstatic.com/userphoto3/photo/2M/22CS/0EOQW1739E28D5C61F131Bmx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-12-09",
-              "poi_id": 878609
-            },
-            {
               "restaurant_name": "阿閒泰",
               "shop_no": "4樓 L4-06",
               "title": "[恒生信用卡$1加碟餸]泰式魚露炸單骨雞翼(六件)",
@@ -21144,22 +21032,6 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-10",
               "poi_id": 785262
-            },
-            {
-              "restaurant_name": "鍾廚",
-              "shop_no": "12樓 1201",
-              "title": "少鹽少糖食店",
-              "offer_type": "訂座折扣",
-              "discount_tag": "少鹽少糖食店",
-              "start_date": "2026-12-10",
-              "end_date": "2027-01-09",
-              "openrice_url": "https://s.openrice.com/QrbS0d24200",
-              "image": "https://static6.orstatic.com/userphoto3/photo/2L/224R/0EN5TT78EA9EA87CC53349mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-12-10",
-              "poi_id": 139676
             },
             {
               "restaurant_name": "ROYAL INN",
@@ -21429,22 +21301,6 @@
           },
           "dining_offers": [
             {
-              "restaurant_name": "Niku Naku Wagyu",
-              "shop_no": "2樓 2025",
-              "title": "【NIKU NAKU WAGYU】$500現金券 (即買即用)",
-              "offer_type": "餐飲券",
-              "discount_tag": "$500",
-              "start_date": "2026-11-15",
-              "end_date": "2026-12-15",
-              "openrice_url": "https://s.openrice.com/QrbS0zC88W0",
-              "image": "https://static8.orstatic.com/userphoto3/photo/35/2HEG/0HNQRRB32EA931B5123C50mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-15",
-              "poi_id": 1148153
-            },
-            {
               "restaurant_name": "譚仔雲南米線",
               "shop_no": "1樓 1023",
               "title": "$50現金券（即買即用）",
@@ -21589,22 +21445,6 @@
               "poi_id": 869415
             },
             {
-              "restaurant_name": "Niku Naku Wagyu",
-              "shop_no": "2樓 2025",
-              "title": "[$1加碟餸] 自家製柚子雪葩一份",
-              "offer_type": "訂座折扣",
-              "discount_tag": "$1",
-              "start_date": "2026-12-01",
-              "end_date": "2026-12-31",
-              "openrice_url": "https://s.openrice.com/QrbS0zC88W0",
-              "image": "https://static8.orstatic.com/userphoto3/photo/35/2HEG/0HNQRRB32EA931B5123C50mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-12-01",
-              "poi_id": 1148153
-            },
-            {
               "restaurant_name": "麺屋こころ",
               "shop_no": "1樓 1005",
               "title": "[恒生信用卡$1加碟餸] 指定小食(半份)",
@@ -21635,22 +21475,6 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-03",
               "poi_id": 657559
-            },
-            {
-              "restaurant_name": "Niku Naku Wagyu",
-              "shop_no": "2樓 2025",
-              "title": "[恒生信用卡$1加碟餸]自家製柚子雪葩一份",
-              "offer_type": "信用卡優惠",
-              "discount_tag": "$1",
-              "start_date": "2026-12-03",
-              "end_date": "2027-01-02",
-              "openrice_url": "https://s.openrice.com/QrbS0zC88W0",
-              "image": "https://static8.orstatic.com/userphoto3/photo/35/2HEG/0HNQRRB32EA931B5123C50mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-12-03",
-              "poi_id": 1148153
             },
             {
               "restaurant_name": "燐寿司",
@@ -22265,38 +22089,6 @@
           },
           "dining_offers": [
             {
-              "restaurant_name": "茶泰",
-              "shop_no": "UG樓 G81",
-              "title": "少鹽少糖食店",
-              "offer_type": "訂座折扣",
-              "discount_tag": "少鹽少糖食店",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS0ZEWA00",
-              "image": "https://static7.orstatic.com/userphoto3/photo/2P/24O8/0F58CIAA0B8AF2654D1853mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 714892
-            },
-            {
-              "restaurant_name": "華御結",
-              "shop_no": "UG樓 G19",
-              "title": "$25現金券 (即買即用)",
-              "offer_type": "餐飲券",
-              "discount_tag": "$25",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS0Oq8A00",
-              "image": "https://static6.orstatic.com/userphoto3/photo/2W/2ABN/0G9EYHF4BDF9EAEA8305AEmx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 672355
-            },
-            {
               "restaurant_name": "太興",
               "shop_no": "UG樓 G89-90",
               "title": "[太興、靠得住、敏華冰廳]  $50 現金券 (即買即用)",
@@ -22551,6 +22343,22 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-11",
               "poi_id": 564975
+            },
+            {
+              "restaurant_name": "華御結",
+              "shop_no": "UG樓 G19",
+              "title": "$25現金券 (即買即用)",
+              "offer_type": "餐飲券",
+              "discount_tag": "$25",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0Oq8A00",
+              "image": "https://static6.orstatic.com/userphoto3/photo/2W/2ABN/0G9EYHF4BDF9EAEA8305AEmx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 672355
             }
           ]
         },
@@ -22787,22 +22595,6 @@
             "official_url": "https://www.metroplaza.com.hk/"
           },
           "dining_offers": [
-            {
-              "restaurant_name": "天仁茗茶",
-              "shop_no": "1樓 182",
-              "title": "$25現金劵(即買即用)",
-              "offer_type": "訂座折扣",
-              "discount_tag": "$25",
-              "start_date": "2026-11-14",
-              "end_date": "2026-12-14",
-              "openrice_url": "https://s.openrice.com/QrbS0hU0700",
-              "image": "https://static6.orstatic.com/userphoto/photo/H/DTD/02Q8T93052E1CB4983DC06mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-14",
-              "poi_id": 516269
-            },
             {
               "restaurant_name": "潮庭",
               "shop_no": "5樓 511-530",
@@ -23225,22 +23017,6 @@
             "official_url": "https://www.mtrmalls.com/"
           },
           "dining_offers": [
-            {
-              "restaurant_name": "牛扒先生",
-              "shop_no": "地下 G03A",
-              "title": "咪嘥嘢食店",
-              "offer_type": "訂座折扣",
-              "discount_tag": "咪嘥嘢食店",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS0bxC100",
-              "image": "https://static8.orstatic.com/userphoto/photo/4/3OY/00Q9K3504530B4B8899F14mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 111511
-            },
             {
               "restaurant_name": "南記粉麵",
               "shop_no": "地下 G15-G16",
@@ -23736,6 +23512,22 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-11",
               "poi_id": 557423
+            },
+            {
+              "restaurant_name": "牛扒先生",
+              "shop_no": "地下 G03A",
+              "title": "咪嘥嘢食店",
+              "offer_type": "訂座折扣",
+              "discount_tag": "咪嘥嘢食店",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0bxC100",
+              "image": "https://static8.orstatic.com/userphoto/photo/4/3OY/00Q9K3504530B4B8899F14mx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 111511
             }
           ]
         }
@@ -23798,22 +23590,6 @@
             "official_url": "https://www.popcorntko.com.hk/tch/facilities-and-services"
           },
           "dining_offers": [
-            {
-              "restaurant_name": "米線陣",
-              "shop_no": "地下 G50B",
-              "title": "少鹽少糖食店",
-              "offer_type": "訂座折扣",
-              "discount_tag": "少鹽少糖食店",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS0iOC900",
-              "image": "https://static5.orstatic.com/userphoto3/photo/34/2GRS/0HJ9L4301AE94C06432166mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 623537
-            },
             {
               "restaurant_name": "星巴克咖啡",
               "shop_no": "1樓 F45-46",
@@ -23927,22 +23703,6 @@
               "poi_id": 95795
             },
             {
-              "restaurant_name": "天仁茗茶",
-              "shop_no": "1樓 F01",
-              "title": "$25現金劵(即買即用)",
-              "offer_type": "訂座折扣",
-              "discount_tag": "$25",
-              "start_date": "2026-12-09",
-              "end_date": "2027-01-08",
-              "openrice_url": "https://s.openrice.com/QrbS009a900",
-              "image": "https://static5.orstatic.com/userphoto2/photo/16/XRA/06O21C2FE7C0DCB31D9F5Bmx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-12-09",
-              "poi_id": 628992
-            },
-            {
               "restaurant_name": "大家樂",
               "shop_no": "地下 G50A",
               "title": "少鹽少糖食店",
@@ -23973,6 +23733,22 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-12",
               "poi_id": 581638
+            },
+            {
+              "restaurant_name": "米線陣",
+              "shop_no": "地下 G50B",
+              "title": "少鹽少糖食店",
+              "offer_type": "訂座折扣",
+              "discount_tag": "少鹽少糖食店",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0iOC900",
+              "image": "https://static5.orstatic.com/userphoto3/photo/34/2GRS/0HJ9L4301AE94C06432166mx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 623537
             }
           ]
         },
@@ -24517,7 +24293,7 @@
               "start_date": "2026-11-30",
               "end_date": "2026-12-30",
               "openrice_url": "https://s.openrice.com/QrbS0PDO200",
-              "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=500",
+              "image": "https://static7.orstatic.com/userphoto/photo/7/5UK/015LDYE4AAD089E44A63F5mx.jpg",
               "status": "active",
               "lifecycle_status": "active",
               "source": "openrice_daily_sync",
@@ -24581,7 +24357,7 @@
               "start_date": "2026-12-03",
               "end_date": "2027-01-02",
               "openrice_url": "https://s.openrice.com/QrbS0lZG000",
-              "image": "https://static6.orstatic.com/userphoto/photo/6/4X9/00Z0K9DAF970D86371B580mx.jpg",
+              "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=500",
               "status": "active",
               "lifecycle_status": "active",
               "source": "openrice_daily_sync",
@@ -24687,22 +24463,6 @@
             "official_url": "https://www.eastpointcity.com.hk/policy-2/"
           },
           "dining_offers": [
-            {
-              "restaurant_name": "元気寿司",
-              "shop_no": "2樓 275A",
-              "title": "【香港美心集團】$50現金券 (1套10張) (即買即用)",
-              "offer_type": "餐飲券",
-              "discount_tag": "$50",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS04w4800",
-              "image": "https://static8.orstatic.com/userphoto/photo/Q/KQU/043ITZ556D98F5109855C3mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 565523
-            },
             {
               "restaurant_name": "淘米漁 · 米湯脆鯇魚火鍋",
               "shop_no": "1樓 160",
@@ -24848,22 +24608,6 @@
               "poi_id": 458312
             },
             {
-              "restaurant_name": "泰國婆",
-              "shop_no": "2樓 238",
-              "title": "咪嘥嘢食店",
-              "offer_type": "訂座折扣",
-              "discount_tag": "咪嘥嘢食店",
-              "start_date": "2026-12-01",
-              "end_date": "2026-12-31",
-              "openrice_url": "https://s.openrice.com/QrbS0hs4D00",
-              "image": "https://static7.orstatic.com/userphoto3/photo/2N/23N0/0EXVLY477341FACBA6B263mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-12-01",
-              "poi_id": 876975
-            },
-            {
               "restaurant_name": "皇玥",
               "shop_no": "2/F 258C",
               "title": "聖誕特級精選禮盒 2026",
@@ -24990,6 +24734,22 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-12",
               "poi_id": 15585
+            },
+            {
+              "restaurant_name": "元気寿司",
+              "shop_no": "2樓 275A",
+              "title": "【香港美心集團】$50現金券 (1套10張) (即買即用)",
+              "offer_type": "餐飲券",
+              "discount_tag": "$50",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS04w4800",
+              "image": "https://static8.orstatic.com/userphoto/photo/Q/KQU/043ITZ556D98F5109855C3mx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 565523
             }
           ]
         }
@@ -25031,22 +24791,6 @@
             "official_url": "https://www.megabox.com.hk/page.php?lang=tchi&page_id=256"
           },
           "dining_offers": [
-            {
-              "restaurant_name": "星巴克咖啡",
-              "shop_no": "6樓 4",
-              "title": "【香港美心集團】$50現金券 (1套10張) (即買即用)",
-              "offer_type": "餐飲券",
-              "discount_tag": "$50",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS0g4m000",
-              "image": "https://static5.orstatic.com/userphoto/photo/0/12/0007M098C45B35CB2982E9mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 19624
-            },
             {
               "restaurant_name": "靠得住粥麵小館",
               "shop_no": "10樓 7",
@@ -25238,6 +24982,22 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-12",
               "poi_id": 821472
+            },
+            {
+              "restaurant_name": "星巴克咖啡",
+              "shop_no": "6樓 4",
+              "title": "【香港美心集團】$50現金券 (1套10張) (即買即用)",
+              "offer_type": "餐飲券",
+              "discount_tag": "$50",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0g4m000",
+              "image": "https://static5.orstatic.com/userphoto/photo/0/12/0007M098C45B35CB2982E9mx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 19624
             }
           ]
         },
@@ -25419,22 +25179,6 @@
               "poi_id": 520558
             },
             {
-              "restaurant_name": "PAUL LAFAYET (創紀之城五期(apm))",
-              "shop_no": "2樓 L2-12",
-              "title": "以「連結里賞」賺里數",
-              "offer_type": "訂座折扣",
-              "discount_tag": "以「連結里賞」賺里數",
-              "start_date": "2026-11-29",
-              "end_date": "2026-12-29",
-              "openrice_url": "https://s.openrice.com/QrbS08I8200",
-              "image": "https://static8.orstatic.com/userphoto/photo/4/3UE/00RC8N6D1416CF5975154Dmx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-29",
-              "poi_id": 139809
-            },
-            {
               "restaurant_name": "綠茶餐廳 (創紀之城五期(apm))",
               "shop_no": "層 1",
               "title": "[恒生信用卡$1加碟餸] 麵包誘惑 (一份)",
@@ -25513,6 +25257,22 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-12",
               "poi_id": 835382
+            },
+            {
+              "restaurant_name": "千両 (創紀之城五期(apm))",
+              "shop_no": "UC樓 43",
+              "title": "【香港美心集團】$50現金券 (1套10張) (即買即用)",
+              "offer_type": "餐飲券",
+              "discount_tag": "$50",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0qxmB00",
+              "image": "https://static5.orstatic.com/userphoto2/photo/2C/1V5N/0D9K98165CE4BA62206A2Amx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 769235
             }
           ]
         },
@@ -26171,22 +25931,6 @@
           },
           "dining_offers": [
             {
-              "restaurant_name": "八月花",
-              "shop_no": "2樓 255",
-              "title": "【香港美心集團】$50現金券 (1套10張) (即買即用)",
-              "offer_type": "餐飲券",
-              "discount_tag": "$50",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS0aBC900",
-              "image": "https://static8.orstatic.com/userphoto2/photo/13/UWK/063RP7C94C4516A09F16EBmx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 635792
-            },
-            {
               "restaurant_name": "天仁茗茶",
               "shop_no": "7樓 702",
               "title": "$25現金劵(即買即用)",
@@ -26395,20 +26139,20 @@
               "poi_id": 673791
             },
             {
-              "restaurant_name": "星巴克咖啡",
-              "shop_no": "地下 G23",
+              "restaurant_name": "八月花",
+              "shop_no": "2樓 255",
               "title": "【香港美心集團】$50現金券 (1套10張) (即買即用)",
               "offer_type": "餐飲券",
               "discount_tag": "$50",
-              "start_date": "2026-12-12",
-              "end_date": "2027-01-11",
-              "openrice_url": "https://s.openrice.com/QrbS0Afi800",
-              "image": "https://static8.orstatic.com/userphoto2/photo/1K/18PY/08U0IBF2609F81AEBC1634mx.jpg",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0aBC900",
+              "image": "https://static8.orstatic.com/userphoto2/photo/13/UWK/063RP7C94C4516A09F16EBmx.jpg",
               "status": "active",
               "lifecycle_status": "active",
               "source": "openrice_daily_sync",
-              "synced_at": "2026-12-12",
-              "poi_id": 564010
+              "synced_at": "2026-12-13",
+              "poi_id": 635792
             }
           ]
         }
@@ -26450,22 +26194,6 @@
             "official_url": "https://www.plazahollywood.com.hk/tc/VIC"
           },
           "dining_offers": [
-            {
-              "restaurant_name": "客館",
-              "shop_no": "3樓 320C",
-              "title": "少鹽少糖食店",
-              "offer_type": "訂座折扣",
-              "discount_tag": "少鹽少糖食店",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS0kruH00",
-              "image": "https://static6.orstatic.com/userphoto3/photo/32/2F95/0H8H5XCA4D80EB8312BA2Fmx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 1138363
-            },
             {
               "restaurant_name": "甘味讚岐手打烏冬",
               "shop_no": "3樓 326-327",
@@ -26723,22 +26451,6 @@
               "poi_id": 13406
             },
             {
-              "restaurant_name": "Bugis@叻沙・海南雞飯",
-              "shop_no": "2樓 234",
-              "title": "少鹽少糖食店",
-              "offer_type": "訂座折扣",
-              "discount_tag": "少鹽少糖食店",
-              "start_date": "2026-12-01",
-              "end_date": "2026-12-31",
-              "openrice_url": "https://s.openrice.com/QrbS0P0m800",
-              "image": "https://static5.orstatic.com/userphoto/photo/K/GIE/039ETWDA4B6F9027EF43A1mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-12-01",
-              "poi_id": 527460
-            },
-            {
               "restaurant_name": "賞茶",
               "shop_no": "3樓 324",
               "title": "少鹽少糖食店",
@@ -26817,6 +26529,22 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-07",
               "poi_id": 471091
+            },
+            {
+              "restaurant_name": "客館",
+              "shop_no": "3樓 320C",
+              "title": "少鹽少糖食店",
+              "offer_type": "訂座折扣",
+              "discount_tag": "少鹽少糖食店",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0kruH00",
+              "image": "https://static6.orstatic.com/userphoto3/photo/32/2F95/0H8H5XCA4D80EB8312BA2Fmx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 1138363
             }
           ]
         },
@@ -26953,22 +26681,6 @@
             "official_url": "https://www.linkhk.com/tc/home/"
           },
           "dining_offers": [
-            {
-              "restaurant_name": "譚仔三哥米線",
-              "shop_no": "1樓 131",
-              "title": "$50現金券（即買即用）",
-              "offer_type": "餐飲券",
-              "discount_tag": "$50",
-              "start_date": "2026-11-12",
-              "end_date": "2026-12-12",
-              "openrice_url": "https://s.openrice.com/QrbS0SBi000",
-              "image": "https://static8.orstatic.com/userphoto/photo/4/3NR/00Q12J86E2E732856050D6mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-11-12",
-              "poi_id": 47984
-            },
             {
               "restaurant_name": "靠得住粥麵小館",
               "shop_no": "1樓 N120",
@@ -27274,22 +26986,6 @@
               "poi_id": 1132251
             },
             {
-              "restaurant_name": "大快活",
-              "shop_no": "2樓 N225",
-              "title": "少鹽少糖食店",
-              "offer_type": "訂座折扣",
-              "discount_tag": "少鹽少糖食店",
-              "start_date": "2026-12-04",
-              "end_date": "2027-01-03",
-              "openrice_url": "https://s.openrice.com/QrbS0abC800",
-              "image": "https://static7.orstatic.com/userphoto/photo/N/I6Z/03LDPAB8B0B3F7F6196CF7mx.jpg",
-              "status": "active",
-              "lifecycle_status": "active",
-              "source": "openrice_daily_sync",
-              "synced_at": "2026-12-04",
-              "poi_id": 545682
-            },
-            {
               "restaurant_name": "&you",
               "shop_no": "地下 G4D",
               "title": "【香港美心集團】$100現金券 (1套10張) (即買即用)",
@@ -27496,6 +27192,38 @@
               "source": "openrice_daily_sync",
               "synced_at": "2026-12-10",
               "poi_id": 868224
+            },
+            {
+              "restaurant_name": "譚仔三哥米線",
+              "shop_no": "1樓 131",
+              "title": "$50現金券（即買即用）",
+              "offer_type": "餐飲券",
+              "discount_tag": "$50",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0SBi000",
+              "image": "https://static8.orstatic.com/userphoto/photo/4/3NR/00Q12J86E2E732856050D6mx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 47984
+            },
+            {
+              "restaurant_name": "CHICKEN FACTORY",
+              "shop_no": "地下 07",
+              "title": "【亞洲國際餐飲集團】$50現金券",
+              "offer_type": "餐飲券",
+              "discount_tag": "$50",
+              "start_date": "2026-12-13",
+              "end_date": "2027-01-12",
+              "openrice_url": "https://s.openrice.com/QrbS0J44C00",
+              "image": "https://static5.orstatic.com/userphoto3/photo/2P/24NW/0F55WKFC940DA03461DEFCmx.jpg",
+              "status": "active",
+              "lifecycle_status": "active",
+              "source": "openrice_daily_sync",
+              "synced_at": "2026-12-13",
+              "poi_id": 803148
             }
           ]
         }
@@ -27536,6 +27264,6 @@
       "happenings": "https://www.langhamplace.com.hk/tc/whats-on"
     }
   },
-  "openrice_sync_at": "2026-12-12T21:36:14.445013+08:00",
-  "openrice_sync_date": "2026-12-12"
+  "openrice_sync_at": "2026-12-13T19:29:41.569803+08:00",
+  "openrice_sync_date": "2026-12-13"
 }
