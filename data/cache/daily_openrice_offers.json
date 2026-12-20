@@ -1,14 +1,14 @@
 {
-  "today": "2026-12-19",
+  "today": "2026-12-20",
   "stats": {
-    "today": "2026-12-19",
+    "today": "2026-12-20",
     "malls": 74,
     "scraped_rows": 3301,
-    "offers_written": 1208,
+    "offers_written": 1192,
     "malls_with_offers": 74,
     "prune": {
-      "pruned_expired": 157,
-      "pruned_dead_url": 39,
+      "pruned_expired": 17,
+      "pruned_dead_url": 47,
       "pruned_scheduled": 0,
       "pruned_generic": 0
     },
