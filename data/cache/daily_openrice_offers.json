@@ -1,18 +1,18 @@
 {
-  "today": "2026-12-31",
+  "today": "2027-01-01",
   "stats": {
-    "today": "2026-12-31",
+    "today": "2027-01-01",
     "malls": 74,
-    "scraped_rows": 3296,
-    "offers_written": 1077,
+    "scraped_rows": 3295,
+    "offers_written": 1149,
     "malls_with_offers": 74,
     "prune": {
-      "pruned_expired": 0,
-      "pruned_dead_url": 53,
+      "pruned_expired": 28,
+      "pruned_dead_url": 18,
       "pruned_scheduled": 0,
       "pruned_generic": 0
     },
-    "live_scraped_rows": 3296,
-    "poi_images_indexed": 7116
+    "live_scraped_rows": 3295,
+    "poi_images_indexed": 7122
   }
 }
